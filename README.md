@@ -12,6 +12,8 @@
 
 A Windows game launcher built with PyQt6. It finds your installed games, shows them as a poster grid and tracks playtime.
 
+<p align="center"><img src="demo.gif" width="960" alt="Kestrel Launcher demo"></p>
+
 **[Download Windows 64-bit `.exe` (No Python Required)](https://github.com/runhavocc/kestrel-launcher/releases/latest)**
 
 Extract the zip. To link the suite apps, extract every zip into the same parent folder. The build is unsigned, so SmartScreen may warn: choose **More info**, then **Run anyway**.
@@ -72,6 +74,12 @@ The launcher does not detect anti-cheat for you. Use these features at your own 
 ## License
 
 [GNU General Public License v3.0](LICENSE), matching the GPL licensing of PyQt6.
+
+## FAQ
+
+### Why does Windows SmartScreen warn on the `.exe`?
+
+The builds are unsigned. Code-signing certificates typically cost $100-300+ a year, and this is a free open-source project. SmartScreen warns about unsigned or little-known downloads; choose **More info**, then **Run anyway**. The full Python source code is in this repository, so you can read it or run the app from source instead.
 
 ## Why This vs. Paid/Bloated Apps
 
