@@ -3,6 +3,7 @@
 <h1 align="center">Kestrel Launcher</h1>
 
 <p align="center">
+  <a href="https://github.com/runhavocc/kestrel-launcher/releases"><img src="https://img.shields.io/github/downloads/runhavocc/kestrel-launcher/total?color=22d3ee&label=Downloads" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/100%25-Open%20Source-22d3ee" alt="100% Open Source">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL%20v3-blue" alt="License: GPL v3"></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776ab" alt="Python 3.10+">
@@ -10,6 +11,10 @@
 </p>
 
 A Windows game launcher built with PyQt6. It finds your installed games, shows them as a poster grid and tracks playtime.
+
+**[Download Windows 64-bit `.exe` (No Python Required)](https://github.com/runhavocc/kestrel-launcher/releases/latest)**
+
+Extract the zip. To link the suite apps, extract every zip into the same parent folder. The build is unsigned, so SmartScreen may warn: choose **More info**, then **Run anyway**.
 
 ![Kestrel Launcher screenshot](screenshot.png)
 
@@ -67,3 +72,26 @@ The launcher does not detect anti-cheat for you. Use these features at your own 
 ## License
 
 [GNU General Public License v3.0](LICENSE), matching the GPL licensing of PyQt6.
+
+## Why This vs. Paid/Bloated Apps
+
+| | Kestrel Launcher | Typical paid or account-based launcher |
+|---|---|---|
+| Price | Free | Free tier or paid |
+| Account | None | Often required |
+| Telemetry | None | Common |
+| Source code | Public, GPL v3 | Usually closed |
+| Games from several stores in one grid | Yes | Varies |
+| Goes online for | Cover art and ping tests | Store, accounts, ads or analytics |
+
+The right-hand column describes common patterns, not any particular product.
+
+## Part of the Kestrel Suite
+
+| App | What it does | Windows build |
+|---|---|---|
+| [**Kestrel Launcher**](https://github.com/runhavocc/kestrel-launcher) | Game library that finds installed games and tracks playtime | [Download](https://github.com/runhavocc/kestrel-launcher/releases/latest) |
+| [**Kestrel Hub**](https://github.com/runhavocc/kestrel-hub) | One window to launch, stop and theme the suite | [Download](https://github.com/runhavocc/kestrel-hub/releases/latest) |
+| [**KestrelClip**](https://github.com/runhavocc/kestrel-clip) | Instant replay with FFmpeg and NVENC | [Download](https://github.com/runhavocc/kestrel-clip/releases/latest) |
+| [**KestrelBoost**](https://github.com/runhavocc/kestrel-boost) | Process priority, power plan and RAM tool for gaming | [Download](https://github.com/runhavocc/kestrel-boost/releases/latest) |
+| [**KestrelCut**](https://github.com/runhavocc/kestrel-cut) | Local AI prompt video editor | [Download](https://github.com/runhavocc/kestrel-cut/releases/latest) |
