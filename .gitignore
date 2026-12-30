@@ -1,0 +1,11 @@
+library*.json
+library.tmp
+covers/
+backups/
+dist/
+build/
+__pycache__/
+*.spec
+*.bak
+*.log
+.env
